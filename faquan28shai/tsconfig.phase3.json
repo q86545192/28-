@@ -1,0 +1,24 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "incremental": false,
+    "noEmit": true
+  },
+  "include": [
+    "src/app/page.tsx",
+    "src/app/create/[sceneId]/page.tsx",
+    "src/app/result/page.tsx",
+    "src/components/create/**/*.tsx",
+    "src/components/create/**/*.ts",
+    "src/stores/generationStore.ts",
+    "src/types/generation.ts",
+    "src/types/scene.ts",
+    "src/data/scenes.ts",
+    "src/components/copywriting/CopyGuide.tsx",
+    "src/components/copywriting/CopyCard.tsx",
+    "src/components/copywriting/KeywordInput.tsx",
+    "src/components/copywriting/client.ts",
+    "src/components/copywriting/model.ts",
+    "src/lib/singleFlight.ts"
+  ]
+}

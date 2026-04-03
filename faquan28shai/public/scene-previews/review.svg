@@ -1,0 +1,22 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="88" y1="56" x2="708" y2="588" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6E8E2"/>
+      <stop offset="1" stop-color="#BD8B7B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="640" rx="48" fill="url(#bg)"/>
+  <circle cx="636" cy="152" r="112" fill="#DFC1B7" fill-opacity="0.75"/>
+  <circle cx="706" cy="102" r="34" fill="#FFF8F6" fill-opacity="0.86"/>
+  <rect x="72" y="88" width="312" height="360" rx="36" fill="#FFF8F6" fill-opacity="0.9"/>
+  <rect x="118" y="138" width="220" height="20" rx="10" fill="#DFC1B7" fill-opacity="0.72"/>
+  <rect x="118" y="184" width="176" height="20" rx="10" fill="#DFC1B7" fill-opacity="0.56"/>
+  <rect x="118" y="230" width="136" height="20" rx="10" fill="#DFC1B7" fill-opacity="0.46"/>
+  <rect x="118" y="306" width="184" height="92" rx="24" fill="#DFC1B7" fill-opacity="0.4"/>
+  <text x="72" y="540" fill="#6D4836" font-family="Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="3">
+    REVIEW
+  </text>
+  <text x="72" y="588" fill="#7E5A47" font-family="Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="4">
+    SCENE PREVIEW
+  </text>
+</svg>

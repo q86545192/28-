@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f6efe8;
+  --foreground: #2f241f;
+  --surface: #fffaf5;
+  --accent-soft: #f0d4bf;
+  --accent-strong: #9a5639;
+  --muted: #715f55;
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --mobile-toolbar-offset: calc(var(--safe-area-bottom) + 7.75rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--foreground);
+  background:
+    radial-gradient(circle at top left, rgba(255, 227, 208, 0.88), transparent 30%),
+    radial-gradient(circle at top right, rgba(245, 214, 187, 0.75), transparent 28%),
+    linear-gradient(180deg, #f9f1e8 0%, #f5ede5 100%);
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+::selection {
+  background: rgba(184, 106, 75, 0.2);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .pb-safe {
+    padding-bottom: calc(var(--safe-area-bottom) + 1rem);
+  }
+
+  .pb-mobile-toolbar {
+    padding-bottom: calc(var(--mobile-toolbar-offset) + 1rem);
+  }
+
+  .bottom-mobile-toolbar {
+    bottom: var(--mobile-toolbar-offset);
+  }
+}

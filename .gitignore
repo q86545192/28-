@@ -1,0 +1,8 @@
+/.idea/
+/.claude/settings.local.json
+/faquan28shai/.claude/
+/faquan28shai/dev-server.log
+
+# 本地参考图，不纳入版本库
+/img_v3_*.jpg
+/poster-agent-show*.png
